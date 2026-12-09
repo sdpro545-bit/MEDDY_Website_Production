@@ -93,6 +93,9 @@ export default function ContactPage() {
                     <span className="text-xs font-bold uppercase tracking-wider text-[#20262B]">
                       Telephone & Field Coordination
                     </span>
+                    <p className="text-sm font-medium text-[#20262B]">
+                      {siteContent.company.contactName}
+                    </p>
                     <p className="text-sm">
                       <a
                         href={`tel:${siteContent.company.phoneRaw}`}

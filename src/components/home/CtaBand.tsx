@@ -23,20 +23,20 @@ export function CtaBand() {
               {siteContent.ctaBand.paragraph}
             </p>
 
-            <div className="pt-4 flex flex-wrap items-center gap-4">
+            <div className="pt-4 flex flex-col sm:flex-row items-stretch sm:items-center gap-3.5 sm:gap-4">
               <Link
                 href="/contact"
-                className="inline-flex items-center gap-2.5 px-8 py-4 rounded-full bg-[#0CA3DC] hover:bg-[#087FB5] text-white font-semibold text-sm sm:text-base transition-all duration-200 shadow-md shadow-[#0CA3DC]/30 active:scale-[0.98]"
+                className="w-full sm:w-auto min-h-[46px] inline-flex items-center justify-center gap-2.5 px-6 sm:px-8 py-3.5 sm:py-4 rounded-full bg-[#0CA3DC] hover:bg-[#087FB5] text-white font-semibold text-sm sm:text-base transition-all duration-200 shadow-md shadow-[#0CA3DC]/30 active:scale-[0.98]"
               >
                 <span>{siteContent.ctaBand.primaryAction.label}</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 flex-shrink-0" />
               </Link>
 
               <a
                 href={`mailto:${siteContent.company.email}`}
-                className="inline-flex items-center gap-2.5 px-7 py-4 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white font-semibold text-sm sm:text-base transition-all duration-200"
+                className="w-full sm:w-auto min-h-[46px] inline-flex items-center justify-center gap-2.5 px-5 sm:px-7 py-3.5 sm:py-4 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/20 text-white font-semibold text-xs sm:text-base transition-all duration-200 break-all sm:break-normal"
               >
-                <Mail className="w-4 h-4 text-[#0CA3DC]" />
+                <Mail className="w-4 h-4 text-[#0CA3DC] flex-shrink-0" />
                 <span>{siteContent.company.email}</span>
               </a>
             </div>

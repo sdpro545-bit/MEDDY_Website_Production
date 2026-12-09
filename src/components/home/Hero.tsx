@@ -373,24 +373,24 @@ export function Hero() {
             {/* Action Buttons: Positioned directly below text */}
             <div
               ref={buttonsRef}
-              className={`pt-1 sm:pt-2 flex flex-wrap items-center gap-3.5 sm:gap-4 transition-transform ${
+              className={`pt-1 sm:pt-2 flex flex-col sm:flex-row items-stretch sm:items-center gap-3 sm:gap-4 w-full sm:w-auto transition-transform ${
                 isIntroRunning ? "page-hero-stagger-actions" : ""
               }`}
             >
               <Link
                 href={siteContent.hero.primaryCta.href}
-                className="inline-flex items-center justify-center gap-2.5 px-7 py-3.5 sm:px-8 sm:py-3.5 rounded-full bg-[#0EA5E0] hover:bg-[#087FB5] text-white font-semibold text-sm sm:text-base transition-all duration-200 shadow-lg shadow-[#0EA5E0]/25 hover:shadow-[#0EA5E0]/45 active:scale-[0.98]"
+                className="w-full sm:w-auto min-h-[46px] inline-flex items-center justify-center gap-2.5 px-7 py-3.5 sm:px-8 sm:py-3.5 rounded-full bg-[#0EA5E0] hover:bg-[#087FB5] text-white font-semibold text-sm sm:text-base transition-all duration-200 shadow-lg shadow-[#0EA5E0]/25 hover:shadow-[#0EA5E0]/45 active:scale-[0.98]"
               >
                 <span>{siteContent.hero.primaryCta.label}</span>
-                <ArrowRight className="w-4 h-4" />
+                <ArrowRight className="w-4 h-4 flex-shrink-0" />
               </Link>
 
               <Link
                 href={siteContent.hero.secondaryCta.href}
-                className="inline-flex items-center justify-center gap-2 px-6 py-3.5 sm:px-7 sm:py-3.5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-semibold text-sm sm:text-base transition-all duration-200 active:scale-[0.98]"
+                className="w-full sm:w-auto min-h-[46px] inline-flex items-center justify-center gap-2 px-7 py-3.5 sm:px-7 sm:py-3.5 rounded-full bg-white/10 hover:bg-white/20 backdrop-blur-md border border-white/30 text-white font-semibold text-sm sm:text-base transition-all duration-200 active:scale-[0.98]"
               >
                 <span>{siteContent.hero.secondaryCta.label}</span>
-                <ChevronRight className="w-4 h-4 text-white/70" />
+                <ChevronRight className="w-4 h-4 text-white/70 flex-shrink-0" />
               </Link>
             </div>
           </div>

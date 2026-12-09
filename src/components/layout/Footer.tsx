@@ -46,7 +46,7 @@ export function Footer() {
                   rel="noopener noreferrer"
                   className="leading-snug text-white/70 hover:text-[#0CA3DC] transition-colors"
                 >
-                  5B, Olushola Agbaje Street, Off Road 13, beside Ascon Fueling, Lekki, Lagos, Nigeria
+                  {siteContent.company.address.formatted}
                 </a>
               </div>
               <div className="flex items-center gap-3">
@@ -57,6 +57,8 @@ export function Footer() {
                 >
                   {siteContent.company.phone}
                 </a>
+                <span className="text-white/40">&bull;</span>
+                <span className="text-white/70">{siteContent.company.contactName}</span>
               </div>
               <div className="flex items-center gap-3">
                 <Mail className="w-4 h-4 text-[#0CA3DC] flex-shrink-0" />

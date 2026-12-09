@@ -36,20 +36,21 @@ export const siteContent = {
   company: {
     legalName: "MEDDY GLOBAL SOLUTIONS LTD",
     shortName: "MEDDY",
+    contactName: "Emmanuel Effiong",
     status: "verified" as const,
     address: {
-      street: "5B, Olushola Agbaje Street, Off Road 13, beside Ascon Fueling",
+      street: "5b Olushola Agbaje Street, Off Road 13",
       area: "Lekki",
       city: "Lagos",
       country: "Nigeria",
-      formatted: "5B, Olushola Agbaje Street, Off Road 13, beside Ascon Fueling, Lekki, Lagos, Nigeria",
+      formatted: "5b Olushola Agbaje Street, Off Road 13, Lekki, Lagos, Nigeria",
       googleMapsUrl: "https://www.google.com/maps/search/?api=1&query=5B+Olushola+Agbaje+Street+Lekki+Lagos+Nigeria",
     },
     email: "info@meddyglobalsolutionsltd.com",
     routingEmail: "mglobalsolutions185@gmail.com",
-    phone: "+234 803 377 4429",
-    phoneRaw: "+2348033774429",
-    whatsappUrl: "https://wa.me/2348033774429",
+    phone: "08064853894",
+    phoneRaw: "+2348064853894",
+    whatsappUrl: "https://wa.me/2348064853894",
   },
 
   navigation: [
