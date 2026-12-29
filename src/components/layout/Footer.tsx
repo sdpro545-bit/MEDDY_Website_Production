@@ -49,7 +49,7 @@ export function Footer() {
                   {siteContent.company.address.formatted}
                 </a>
               </div>
-              <div className="flex items-center gap-3">
+              <div className="flex flex-wrap items-center gap-x-3 gap-y-1">
                 <Phone className="w-4 h-4 text-[#0CA3DC] flex-shrink-0" />
                 <a
                   href={`tel:${siteContent.company.phoneRaw}`}
@@ -57,14 +57,14 @@ export function Footer() {
                 >
                   {siteContent.company.phone}
                 </a>
-                <span className="text-white/40">&bull;</span>
+                <span className="text-white/40 hidden sm:inline">&bull;</span>
                 <span className="text-white/70">{siteContent.company.contactName}</span>
               </div>
-              <div className="flex items-center gap-3">
-                <Mail className="w-4 h-4 text-[#0CA3DC] flex-shrink-0" />
+              <div className="flex items-start gap-3 min-w-0">
+                <Mail className="w-4 h-4 text-[#0CA3DC] flex-shrink-0 mt-0.5" />
                 <a
                   href={`mailto:${siteContent.company.email}`}
-                  className="text-white/80 hover:text-[#0CA3DC] transition-colors"
+                  className="text-white/80 hover:text-[#0CA3DC] transition-colors break-all min-w-0"
                 >
                   {siteContent.company.email}
                 </a>
@@ -121,9 +121,9 @@ export function Footer() {
         </div>
 
         {/* Bottom Strip: Copyright & Verified Status */}
-        <div className="pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-white/50 gap-4">
+        <div className="pt-8 flex flex-col md:flex-row items-center justify-between text-xs text-white/50 gap-4 text-center md:text-left">
           <p>© {currentYear} {siteContent.company.legalName}. All rights reserved.</p>
-          <div className="flex items-center gap-6">
+          <div className="flex flex-wrap items-center justify-center md:justify-end gap-x-6 gap-y-2">
             <Link href="/hsse" className="hover:text-white/80 transition-colors">
               HSSE Policy
             </Link>

@@ -99,7 +99,7 @@ export function Header() {
     >
       {/* Main Frosted Glass Navigation Bar */}
       <nav
-        className="transition-all duration-300 py-3.5 px-6"
+        className="transition-all duration-300 py-3.5 px-4 sm:px-6"
         style={glassStyles}
         aria-label="Main Navigation"
       >
@@ -177,7 +177,7 @@ export function Header() {
           <button
             type="button"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-            className={`md:hidden relative w-10 h-10 flex flex-col items-center justify-center gap-1.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0EA5E0] transition-transform active:scale-90 ${
+            className={`md:hidden relative w-11 h-11 flex flex-col items-center justify-center gap-1.5 rounded-lg focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[#0EA5E0] transition-transform active:scale-90 ${
               isTransitionIce ? "text-[#06121F]" : "text-white"
             }`}
             aria-expanded={mobileMenuOpen}
@@ -204,7 +204,7 @@ export function Header() {
 
       {/* Animated Mobile Drawer Navigation with Slide Down/Up Physics */}
       <div
-        className={`md:hidden fixed inset-x-0 top-[64px] bottom-0 h-[calc(100dvh-64px)] bg-[#06121F]/98 backdrop-blur-2xl z-40 flex flex-col p-6 overflow-y-auto transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] ${
+        className={`md:hidden fixed inset-x-0 top-[76px] bottom-0 h-[calc(100dvh-76px)] bg-[#06121F]/98 backdrop-blur-2xl z-40 flex flex-col p-6 overflow-y-auto transition-all duration-400 ease-[cubic-bezier(0.16,1,0.3,1)] ${
           mobileMenuOpen
             ? "opacity-100 translate-y-0 pointer-events-auto visible"
             : "opacity-0 -translate-y-8 pointer-events-none invisible"
